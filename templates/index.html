@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+    <title>AI Assistant</title>
+</head>
+<body>
+    <h1>AI Personal Assistant</h1>
+    <div class="container">
+        <h2>Ask Anything</h2>
+        <form id = 'generate'>
+            <input type="text" id = 'query' placeholder="Ask Anything...">
+            <button id="text-btn" type="submit">Ask</button>
+        <div class="output-gen output"></div>
+    </form>
+    <h2>Summarize email</h2>
+    <form id = 'summarize'>
+        <input type="text" id="email" placeholder="Paste your email here...">
+        <button id= 'email-btn' type="submit">Summarize</button>
+        <div class="output-email output"></div>
+    </form>
+    </div>
+    <script src="{{ url_for('static',filename='script.js') }}"></script>
+</body>
+</html>
