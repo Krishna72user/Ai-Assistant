@@ -23,5 +23,5 @@ def summarize():
     html = md_to_html(result)
     output = {"summary":html}
     return jsonify(output)
-
-# app.run(debug=True) # For development
+if __name__ == "__main__":
+    app.run(debug=True) # For development
