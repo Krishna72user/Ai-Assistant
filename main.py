@@ -24,4 +24,4 @@ def summarize():
     output = {"summary":html}
     return jsonify(output)
 
-app.run(debug=True)
+# app.run(debug=True) # For development
